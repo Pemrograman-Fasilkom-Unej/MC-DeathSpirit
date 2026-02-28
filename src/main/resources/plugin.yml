@@ -1,0 +1,9 @@
+name: DeadSpirit
+version: 1.0
+main: com.darkun7.deadspirit.DeadSpirit
+api-version: 1.21
+description: Dead spirit and echoes of action.
+
+commands:
+  mobcodex:
+    description: Show your mob kill history

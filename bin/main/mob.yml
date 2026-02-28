@@ -1,0 +1,246 @@
+mobs:
+  # overworld:
+  - name: zombie
+    egg_material: zombie_spawn_egg
+    origin_world: overworld
+  - name: skeleton
+    egg_material: skeleton_spawn_egg
+    origin_world: overworld
+  - name: creeper
+    egg_material: creeper_spawn_egg
+    origin_world: overworld
+  - name: spider
+    egg_material: spider_spawn_egg
+    origin_world: overworld
+  - name: enderman
+    egg_material: enderman_spawn_egg
+    origin_world: overworld
+  - name: witch
+    egg_material: witch_spawn_egg
+    origin_world: overworld
+  - name: cow
+    egg_material: cow_spawn_egg
+    origin_world: overworld
+  - name: pig
+    egg_material: pig_spawn_egg
+    origin_world: overworld
+  - name: sheep
+    egg_material: sheep_spawn_egg
+    origin_world: overworld
+  - name: chicken
+    egg_material: chicken_spawn_egg
+    origin_world: overworld
+  - name: wolf
+    egg_material: wolf_spawn_egg
+    origin_world: overworld
+  - name: fox
+    egg_material: fox_spawn_egg
+    origin_world: overworld
+  - name: bee
+    egg_material: bee_spawn_egg
+    origin_world: overworld
+  - name: villager
+    egg_material: villager_spawn_egg
+    origin_world: overworld
+  - name: iron_golem
+    egg_material: none
+    origin_world: overworld
+  - name: snow_golem
+    egg_material: none
+    origin_world: overworld
+  - name: allay
+    egg_material: allay_spawn_egg
+    origin_world: overworld
+  - name: sniffer
+    egg_material: sniffer_spawn_egg
+    origin_world: overworld
+  - name: camel
+    egg_material: camel_spawn_egg
+    origin_world: overworld
+  - name: frog
+    egg_material: frog_spawn_egg
+    origin_world: overworld
+  - name: axolotl
+    egg_material: axolotl_spawn_egg
+    origin_world: overworld
+  - name: glow_squid
+    egg_material: glow_squid_spawn_egg
+    origin_world: overworld
+  - name: drowned
+    egg_material: drowned_spawn_egg
+    origin_world: overworld
+  - name: phantom
+    egg_material: phantom_spawn_egg
+    origin_world: overworld
+  - name: ravager
+    egg_material: ravager_spawn_egg
+    origin_world: overworld
+  - name: vex
+    egg_material: vex_spawn_egg
+    origin_world: overworld
+  - name: evoker
+    egg_material: evoker_spawn_egg
+    origin_world: overworld
+  - name: vindicator
+    egg_material: vindicator_spawn_egg
+    origin_world: overworld
+  - name: pillager
+    egg_material: pillager_spawn_egg
+    origin_world: overworld
+  - name: illusioner
+    egg_material: illusioner_spawn_egg
+    origin_world: overworld
+  - name: guardian
+    egg_material: guardian_spawn_egg
+    origin_world: overworld
+  - name: elder_guardian
+    egg_material: elder_guardian_spawn_egg
+    origin_world: overworld
+  - name: slime
+    egg_material: slime_spawn_egg
+    origin_world: overworld
+  - name: magma_cube
+    egg_material: magma_cube_spawn_egg
+    origin_world: overworld
+  - name: silverfish
+    egg_material: silverfish_spawn_egg
+    origin_world: overworld
+  - name: endermite
+    egg_material: endermite_spawn_egg
+    origin_world: overworld
+  - name: llama
+    egg_material: llama_spawn_egg
+    origin_world: overworld
+  - name: panda
+    egg_material: panda_spawn_egg
+    origin_world: overworld
+  - name: polar_bear
+    egg_material: polar_bear_spawn_egg
+    origin_world: overworld
+  - name: dolphin
+    egg_material: dolphin_spawn_egg
+    origin_world: overworld
+  - name: turtle
+    egg_material: turtle_spawn_egg
+    origin_world: overworld
+  - name: cod
+    egg_material: cod_spawn_egg
+    origin_world: overworld
+  - name: salmon
+    egg_material: salmon_spawn_egg
+    origin_world: overworld
+  - name: pufferfish
+    egg_material: pufferfish_spawn_egg
+    origin_world: overworld
+  - name: tropical_fish
+    egg_material: tropical_fish_spawn_egg
+    origin_world: overworld
+  - name: squid
+    egg_material: squid_spawn_egg
+    origin_world: overworld
+  - name: armadillo
+    egg_material: armadillo_spawn_egg
+    origin_world: overworld
+  - name: breeze
+    egg_material: breeze_spawn_egg
+    origin_world: overworld
+  - name: bogged
+    egg_material: bogged_spawn_egg
+    origin_world: overworld
+  - name: warden
+    egg_material: warden_spawn_egg
+    origin_world: overworld
+  - name: tadpole
+    egg_material: tadpole_spawn_egg
+    origin_world: overworld
+  - name: goat
+    egg_material: goat_spawn_egg
+    origin_world: overworld
+  - name: horse
+    egg_material: horse_spawn_egg
+    origin_world: overworld
+  - name: donkey
+    egg_material: donkey_spawn_egg
+    origin_world: overworld
+  - name: mule
+    egg_material: mule_spawn_egg
+    origin_world: overworld
+  - name: cat
+    egg_material: cat_spawn_egg
+    origin_world: overworld
+  - name: ocelot
+    egg_material: ocelot_spawn_egg
+    origin_world: overworld
+  - name: parrot
+    egg_material: parrot_spawn_egg
+    origin_world: overworld
+  - name: bat
+    egg_material: bat_spawn_egg
+    origin_world: overworld
+  - name: husk
+    egg_material: husk_spawn_egg
+    origin_world: overworld
+  - name: stray
+    egg_material: stray_spawn_egg
+    origin_world: overworld
+  - name: cave_spider
+    egg_material: cave_spider_spawn_egg
+    origin_world: overworld
+  - name: wandering_trader
+    egg_material: wandering_trader_spawn_egg
+    origin_world: overworld
+  - name: trader_llama
+    egg_material: trader_llama_spawn_egg
+    origin_world: overworld
+  - name: mooshroom
+    egg_material: mooshroom_spawn_egg
+    origin_world: overworld
+  - name: wither
+    egg_material: none
+    origin_world: overworld
+
+  # nether:
+  - name: zombified_piglin
+    egg_material: zombified_piglin_spawn_egg
+    origin_world: nether
+  - name: ghast
+    egg_material: ghast_spawn_egg
+    origin_world: nether
+  - name: blaze
+    egg_material: blaze_spawn_egg
+    origin_world: nether
+  - name: magma_cube
+    egg_material: magma_cube_spawn_egg
+    origin_world: nether
+  - name: wither_skeleton
+    egg_material: wither_skeleton_spawn_egg
+    origin_world: nether
+  - name: hoglin
+    egg_material: hoglin_spawn_egg
+    origin_world: nether
+  - name: strider
+    egg_material: strider_spawn_egg
+    origin_world: nether
+  - name: piglin
+    egg_material: piglin_spawn_egg
+    origin_world: nether
+  - name: piglin_brute
+    egg_material: piglin_brute_spawn_egg
+    origin_world: nether
+  - name: zoglin
+    egg_material: zoglin_spawn_egg
+    origin_world: nether
+
+  # the_end:
+  - name: ender_dragon
+    egg_material: none
+    origin_world: the_end
+  - name: enderman
+    egg_material: enderman_spawn_egg
+    origin_world: the_end
+  - name: shulker
+    egg_material: shulker_spawn_egg
+    origin_world: the_end
+  - name: endermite
+    egg_material: endermite_spawn_egg
+    origin_world: the_end

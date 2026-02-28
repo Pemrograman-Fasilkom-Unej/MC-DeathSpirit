@@ -1,0 +1,24 @@
+config-version: "240807-prod"
+# Chance for a mob to spawn when a player dies (0.0 to 1.0)
+mob-spawn-chance: 0.3
+
+# Mob type to spawn: "ZOMBIE", "SKELETON", or "RANDOM"
+mob-type: RANDOM
+
+# Custom potion-like effects to apply (mapped to PotionEffectTypes)
+effects:
+  - WEAVING
+  - OOZING
+  - WIND_CHARGED
+  - INFESTED
+  - HEALTH_BOOST
+  - STRENGTH
+  - SPEED
+  # - INVISIBLE
+
+min-effects: 1
+max-effects: 2
+
+emerald-drop-chance: 0.5
+emerald-min: 2
+emerald-max: 4
